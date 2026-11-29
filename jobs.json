@@ -1,5 +1,95 @@
 [
   {
+    "id": "auto-20261129-1",
+    "title": "Social Media Executive (Hospitality)",
+    "company": "Confidential — via Qureos",
+    "location": "Muscat, Oman",
+    "mode": "oman",
+    "seniority": "junior",
+    "pay": "Not disclosed",
+    "source": "Qureos",
+    "url": "https://app.qureos.com/jobs/social-media-executive-1760026723168",
+    "tags": [
+      "social media",
+      "content creation",
+      "hospitality",
+      "oman"
+    ],
+    "desc": "Muscat hospitality-sector role creating social content and covering drone/photography work; asks for at least 1 year in social media, content creation or digital marketing."
+  },
+  {
+    "id": "auto-20261129-2",
+    "title": "Social Media Coordinator",
+    "company": "KYNY Group",
+    "location": "Remote",
+    "mode": "remote",
+    "seniority": "entry",
+    "pay": "$50,000-$55,000/yr",
+    "source": "Wellfound",
+    "url": "https://wellfound.com/jobs/4491976-social-media-coordinator",
+    "tags": [
+      "social media",
+      "content",
+      "remote",
+      "entry level"
+    ],
+    "desc": "Fully remote social media coordinator role that explicitly encourages entry-level candidates to apply; no visa sponsorship."
+  },
+  {
+    "id": "auto-20261129-3",
+    "title": "Social Media Specialist",
+    "company": "The Integration Point Company",
+    "location": "Muscat, Oman",
+    "mode": "oman",
+    "seniority": "junior",
+    "pay": "Not disclosed",
+    "source": "Tanqeeb",
+    "url": "https://oman.tanqeeb.com/jobs/view/20528112/sid:",
+    "tags": [
+      "social media",
+      "telecom",
+      "oman",
+      "content"
+    ],
+    "desc": "Muscat telecom-sector company seeking a creative Social Media Officer to manage brand presence and content."
+  },
+  {
+    "id": "auto-20261129-4",
+    "title": "Content Creator Intern",
+    "company": "Choice Advertising Agency",
+    "location": "Muscat, Oman",
+    "mode": "oman",
+    "seniority": "entry",
+    "pay": "Stipend",
+    "source": "Qureos",
+    "url": "https://app.qureos.com/jobs/66bf27ada8620660d9da3081",
+    "tags": [
+      "content creation",
+      "internship",
+      "social media",
+      "oman"
+    ],
+    "desc": "In-person Muscat agency internship creating content for clients' social media platforms, with a stipend and a possible path to full-time."
+  },
+  {
+    "id": "auto-20261129-5",
+    "title": "Social Media Coordinator (Part-Time)",
+    "company": "Confidential — via VirtualVocations",
+    "location": "Remote",
+    "mode": "remote",
+    "seniority": "junior",
+    "pay": "Not disclosed",
+    "source": "VirtualVocations",
+    "url": "https://www.virtualvocations.com/job/social-media-coordinator-3146734-i.html",
+    "tags": [
+      "social media",
+      "remote",
+      "analytics",
+      "junior"
+    ],
+    "desc": "Part-time remote role managing multiple social channels, engaging audiences and tracking analytics; asks for 1-2 years of experience."
+  },
+  {
     "id": "auto-20261128-1",
     "title": "Marketing Trainee",
     "company": "Confidential — via Qureos",
@@ -483,97 +573,6 @@
       "oman"
     ],
     "desc": "1-3 yrs role managing Facebook, Instagram, TikTok and LinkedIn plus monthly and annual social performance reporting."
-  },
-  {
-    "id": "auto-20261123-3",
-    "title": "Junior Social Media Manager",
-    "company": "WeLearn",
-    "location": "Remote (Europe)",
-    "mode": "remote",
-    "seniority": "junior",
-    "pay": "Not disclosed",
-    "source": "Working Nomads",
-    "url": "https://www.workingnomads.com/jobs/junior-social-media-manager-welearn-1949133",
-    "tags": [
-      "social media",
-      "content creation",
-      "remote",
-      "freelance"
-    ],
-    "desc": "Full-remote freelance role building social strategy and scheduling creator content for a Meta/Google-founded ed-tech scale-up, Europe-based."
-  },
-  {
-    "id": "auto-20261123-4",
-    "title": "Social Media Marketing Specialist",
-    "company": "Nest Step",
-    "location": "Remote (Europe)",
-    "mode": "remote",
-    "seniority": "junior",
-    "pay": "Not disclosed",
-    "source": "We Work Remotely",
-    "url": "https://weworkremotely.com/listings/nest-step-social-media-marketing-specialist-remote-europe-based",
-    "tags": [
-      "social media",
-      "content strategy",
-      "influencer marketing",
-      "remote"
-    ],
-    "desc": "Europe-based remote role leading social media execution and content strategy for a Berlin digital marketing agency; posted this week."
-  },
-  {
-    "id": "auto-20261122-1",
-    "title": "Digital Marketing Assistant",
-    "company": "Al Naba",
-    "location": "Muscat, Oman",
-    "mode": "oman",
-    "seniority": "entry",
-    "pay": "Not disclosed",
-    "source": "NaukriGulf",
-    "url": "https://www.naukrigulf.com/digital-marketing-assistant-jobs-in-muscat-oman-in-al-nab-2-to-8-years-n-cd-39537-jid-231025000490",
-    "tags": [
-      "digital marketing",
-      "social media",
-      "oman",
-      "assistant"
-    ],
-    "desc": "Qualifications section asks for 0-2 yrs experience supporting digital marketing and social campaigns in Muscat."
-  },
-  {
-    "id": "auto-20261122-2",
-    "title": "Social Media Coordinator",
-    "company": "Crewfare",
-    "location": "Remote",
-    "mode": "remote",
-    "seniority": "junior",
-    "pay": "Not disclosed",
-    "source": "Company careers page",
-    "url": "https://crewfare.com/careers/social-media-coordinator",
-    "tags": [
-      "social media",
-      "content creation",
-      "tiktok",
-      "instagram",
-      "community"
-    ],
-    "desc": "Fully remote role (1-3 yrs exp) owning Instagram, TikTok and LinkedIn presence plus content calendar and ambassador program."
-  },
-  {
-    "id": "auto-20261122-3",
-    "title": "Sales & Marketing Executive (Digital Marketing)",
-    "company": "Six Senses Zighy Bay",
-    "location": "Musandam, Oman",
-    "mode": "oman",
-    "seniority": "junior",
-    "pay": "Not disclosed",
-    "source": "Tanqeeb",
-    "url": "https://oman.tanqeeb.com/jobs/view/20566463/sid:",
-    "tags": [
-      "digital marketing",
-      "social media",
-      "hospitality",
-      "content creation"
-    ],
-    "desc": "1-2 yrs exp role editing social content and designing graphics for a luxury resort's digital marketing."
   },
   {
     "id": "s1",
