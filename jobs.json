@@ -1,5 +1,95 @@
 [
   {
+    "id": "auto-20261204-1",
+    "title": "Jr. Social Media Manager, Platform",
+    "company": "Digital Media Management",
+    "location": "Remote (USA)",
+    "mode": "remote",
+    "seniority": "junior",
+    "pay": "$21.63-$24.04/hr",
+    "source": "Remotive",
+    "url": "https://remotive.com/remote/jobs/marketing/jr-social-media-manager-platform-4417884",
+    "tags": [
+      "social media",
+      "remote",
+      "entry level",
+      "content"
+    ],
+    "desc": "Fully remote junior role overseeing social accounts for film and TV clients; US-based, posted about 2 days ago."
+  },
+  {
+    "id": "auto-20261204-2",
+    "title": "AI Content Coordinator",
+    "company": "Vocal Media",
+    "location": "Remote (USA)",
+    "mode": "remote",
+    "seniority": "entry",
+    "pay": "$65,000-$70,000/yr",
+    "source": "Built In",
+    "url": "https://builtin.com/job/ai-content-coordinator/8977474",
+    "tags": [
+      "content creation",
+      "ai tools",
+      "social media",
+      "remote"
+    ],
+    "desc": "Fully remote entry-level role managing Vocal's AI-powered social accounts and building prompt/workflow systems for content creation; posted yesterday."
+  },
+  {
+    "id": "auto-20261204-3",
+    "title": "Social Media Coordinator",
+    "company": "Typeform",
+    "location": "Remote (USA)",
+    "mode": "remote",
+    "seniority": "junior",
+    "pay": "Not disclosed",
+    "source": "Built In",
+    "url": "https://builtin.com/job/social-media-coordinator/9287462",
+    "tags": [
+      "social media",
+      "content",
+      "remote",
+      "saas"
+    ],
+    "desc": "Fully remote junior role owning day-to-day execution of Typeform's branded social channels across LinkedIn, Instagram and TikTok; reposted yesterday."
+  },
+  {
+    "id": "auto-20261204-4",
+    "title": "Social Media Specialist",
+    "company": "Confidential — classifieds/marketplace group",
+    "location": "Muscat, Oman",
+    "mode": "oman",
+    "seniority": "junior",
+    "pay": "$18k-$32k/yr (est.)",
+    "source": "ZeroTaxJobs",
+    "url": "https://zerotaxjobs.com/jobs/social-media-specialist-6vrmx782",
+    "tags": [
+      "social media",
+      "analytics",
+      "oman",
+      "visa sponsorship"
+    ],
+    "desc": "Office-based Muscat role at a classifieds/marketplace group running social channels and tying strategy to business goals; targets intermediate experience, visa sponsorship offered, posted about 5 days ago."
+  },
+  {
+    "id": "auto-20261204-5",
+    "title": "Social Media Marketing Coordinator",
+    "company": "Forecastr",
+    "location": "Remote (USA)",
+    "mode": "remote",
+    "seniority": "entry",
+    "pay": "$65,000-$70,000/yr",
+    "source": "Remote.co",
+    "url": "https://www.remote.co/job-details/social-media-marketing-coordinator-b3a24d6d-3c07-408c-a755-1714fbcda8a4",
+    "tags": [
+      "social media",
+      "marketing",
+      "remote",
+      "entry level"
+    ],
+    "desc": "Fully remote entry-level social media marketing coordinator role; posted about 4 days ago."
+  },
+  {
     "id": "auto-20261203-1",
     "title": "Social Media & Digital Marketing Executive",
     "company": "Confidential — via Qureos",
@@ -482,96 +572,6 @@
       "oman"
     ],
     "desc": "In-person Muscat agency internship creating content for clients' social media platforms, with a stipend and a possible path to full-time."
-  },
-  {
-    "id": "auto-20261129-5",
-    "title": "Social Media Coordinator (Part-Time)",
-    "company": "Confidential — via VirtualVocations",
-    "location": "Remote",
-    "mode": "remote",
-    "seniority": "junior",
-    "pay": "Not disclosed",
-    "source": "VirtualVocations",
-    "url": "https://www.virtualvocations.com/job/social-media-coordinator-3146734-i.html",
-    "tags": [
-      "social media",
-      "remote",
-      "analytics",
-      "junior"
-    ],
-    "desc": "Part-time remote role managing multiple social channels, engaging audiences and tracking analytics; asks for 1-2 years of experience."
-  },
-  {
-    "id": "auto-20261128-1",
-    "title": "Marketing Trainee",
-    "company": "Confidential — via Qureos",
-    "location": "Muscat, Oman",
-    "mode": "oman",
-    "seniority": "entry",
-    "pay": "Not disclosed",
-    "source": "Qureos",
-    "url": "https://app.qureos.com/jobs/marketing-trainee-1757110156510",
-    "tags": [
-      "marketing",
-      "trainee",
-      "oman",
-      "branding"
-    ],
-    "desc": "Muscat trainee role assisting with campaign planning, promotions and brand initiatives; roughly a 1-month trainee period that can lead to a Marketing Assistant or Junior Executive role."
-  },
-  {
-    "id": "auto-20261128-2",
-    "title": "Startup Marketing Specialist",
-    "company": "ZabonEx",
-    "location": "Muscat, Oman",
-    "mode": "oman",
-    "seniority": "junior",
-    "pay": "Not disclosed",
-    "source": "Qureos",
-    "url": "https://app.qureos.com/jobs/startup-marketing-specialist-1777593795252",
-    "tags": [
-      "digital marketing",
-      "startup",
-      "growth",
-      "oman"
-    ],
-    "desc": "Full-time on-site role at a Muscat AI/predictive-analytics startup covering marketing, sales and growth strategy to help scale the business fast."
-  },
-  {
-    "id": "auto-20261128-3",
-    "title": "Marketing Intern",
-    "company": "ManaraAI",
-    "location": "Muscat, Oman",
-    "mode": "oman",
-    "seniority": "entry",
-    "pay": "Not disclosed",
-    "source": "JobsXDubai",
-    "url": "https://jobxdubai.com/jobs/li-4476642385-marketing-intern.md",
-    "tags": [
-      "marketing",
-      "internship",
-      "linkedin",
-      "oman"
-    ],
-    "desc": "Paid internship at a Muscat GRC-technology startup supporting brand awareness, LinkedIn presence and lead-generation outreach; reports to the CEO."
-  },
-  {
-    "id": "auto-20261128-4",
-    "title": "Associate - Digital Marketing",
-    "company": "Majid Al Futtaim",
-    "location": "Muscat, Oman",
-    "mode": "oman",
-    "seniority": "mid",
-    "pay": "Not disclosed",
-    "source": "NaukriGulf",
-    "url": "https://www.naukrigulf.com/associate-digital-marketing-jobs-in-oman-in-majid-al-futtaim-2-to-3-years-n-cd-20010198-jid-241125502463",
-    "tags": [
-      "digital marketing",
-      "ecommerce",
-      "paid media",
-      "oman"
-    ],
-    "desc": "MAF Retail role in Muscat running paid digital campaigns and coordinating with creative teams; asks for 2-3 years of e-commerce or performance-marketing experience."
   },
   {
     "id": "s1",
