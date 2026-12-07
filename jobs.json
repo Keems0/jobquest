@@ -1,5 +1,77 @@
 [
   {
+    "id": "auto-20261207-1",
+    "title": "Brand Marketing Coordinator",
+    "company": "Nelson",
+    "location": "Remote (USA)",
+    "mode": "remote",
+    "seniority": "entry",
+    "pay": "$20-$30/hr",
+    "source": "Built In",
+    "url": "https://www.builtinboston.com/job/brand-marketing-coordinator/10987206",
+    "tags": [
+      "branding",
+      "content",
+      "remote",
+      "entry level"
+    ],
+    "desc": "Fully remote entry-level role supporting brand marketing campaigns and content execution for a staffing/recruiting company; posted yesterday."
+  },
+  {
+    "id": "auto-20261207-2",
+    "title": "Digital Marketer",
+    "company": "Bisorto Global LLP",
+    "location": "Muscat, Oman",
+    "mode": "oman",
+    "seniority": "junior",
+    "pay": "Not disclosed",
+    "source": "JobXDubai (LinkedIn)",
+    "url": "https://jobxdubai.com/jobs/li-4475488910-digital-marketer",
+    "tags": [
+      "digital marketing",
+      "seo",
+      "social media",
+      "oman"
+    ],
+    "desc": "On-site Muscat role planning and optimizing digital campaigns across social media and search to build awareness and generate leads; junior level, posted about a week ago."
+  },
+  {
+    "id": "auto-20261207-3",
+    "title": "Digital Marketer Executive",
+    "company": "Crystal Flash LLC",
+    "location": "Muscat, Oman",
+    "mode": "oman",
+    "seniority": "junior",
+    "pay": "Not disclosed",
+    "source": "Qureos",
+    "url": "https://app.qureos.com/jobs/6860f2db55fb9cfa124a7877",
+    "tags": [
+      "digital marketing",
+      "ppc",
+      "social media",
+      "oman"
+    ],
+    "desc": "Muscat role at a lighting/solar products company building and running campaigns across PPC, social and email channels; asks for 1+ year of experience and fluent Arabic."
+  },
+  {
+    "id": "auto-20261207-4",
+    "title": "Marketing Trainee",
+    "company": "Confidential — via Qureos",
+    "location": "Muscat, Oman",
+    "mode": "oman",
+    "seniority": "entry",
+    "pay": "Not disclosed",
+    "source": "Qureos",
+    "url": "https://app.qureos.com/jobs/marketing-trainee-1757110156510",
+    "tags": [
+      "marketing",
+      "trainee",
+      "social media",
+      "oman"
+    ],
+    "desc": "One-month Muscat trainee program supporting social media content and campaigns, with a path to a permanent marketing assistant or junior executive role."
+  },
+  {
     "id": "auto-20261206-3",
     "title": "Social Media Specialist",
     "company": "Dubizzle Group",
@@ -500,78 +572,6 @@
       "saas"
     ],
     "desc": "Remote junior content-marketing role at a B2B SaaS/market-research company asking for about 1-3 years of content or digital marketing experience; posted today."
-  },
-  {
-    "id": "auto-20261201-1",
-    "title": "Social Media & Digital Marketing Executive",
-    "company": "Levatio Suites (Radisson Hotel Group)",
-    "location": "Muscat, Oman",
-    "mode": "oman",
-    "seniority": "junior",
-    "pay": "Not disclosed",
-    "source": "Built In",
-    "url": "https://builtin.com/job/social-media-digital-marketing-executive/9292477",
-    "tags": [
-      "social media",
-      "digital marketing",
-      "hospitality",
-      "oman"
-    ],
-    "desc": "Muscat hotel-group role managing social presence, content and promotions across two hotels and several dining brands; tagged junior, posted about 11 days ago."
-  },
-  {
-    "id": "auto-20261130-5",
-    "title": "Social Media & Marketing Coordinator",
-    "company": "Confidential — via Built In",
-    "location": "Remote",
-    "mode": "remote",
-    "seniority": "junior",
-    "pay": "Not disclosed",
-    "source": "Built In",
-    "url": "https://builtin.com/job/social-media-marketing-coordinator/9794683",
-    "tags": [
-      "social media",
-      "marketing",
-      "remote",
-      "agency"
-    ],
-    "desc": "Remote junior role at an agency/HR-tech company owning external presence and digital-channel visibility; posted 2 days ago, open to several locations."
-  },
-  {
-    "id": "auto-20261130-4",
-    "title": "Digital Marketing Assistant",
-    "company": "Al Naba",
-    "location": "Muscat, Oman",
-    "mode": "oman",
-    "seniority": "entry",
-    "pay": "Not disclosed",
-    "source": "NaukriGulf",
-    "url": "https://www.naukrigulf.com/digital-marketing-assistant-jobs-in-muscat-oman-in-al-nab-2-to-8-years-n-cd-39537-jid-231025000490",
-    "tags": [
-      "digital marketing",
-      "social media",
-      "oman",
-      "paid campaigns"
-    ],
-    "desc": "Muscat role supporting digital campaigns and social media; qualifications section asks for 0-2 years of experience in digital marketing or related roles."
-  },
-  {
-    "id": "auto-20261130-3",
-    "title": "Digital/Social Coordinator",
-    "company": "The Refinery",
-    "location": "Remote (USA)",
-    "mode": "remote",
-    "seniority": "junior",
-    "pay": "$25-$30/hr",
-    "source": "Remotive",
-    "url": "https://remotive.com/remote/jobs/marketing/digital-social-coordinator-5743887",
-    "tags": [
-      "social media",
-      "digital marketing",
-      "remote",
-      "entertainment"
-    ],
-    "desc": "Fully remote entertainment-marketing agency role asking for 1-2 years in a related role; no entertainment-industry background required, posted about 5 days ago."
   },
   {
     "id": "s1",
