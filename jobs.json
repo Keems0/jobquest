@@ -1,5 +1,77 @@
 [
   {
+    "id": "auto-20261213-1",
+    "title": "Digital Marketing (LinkedIn & Google)",
+    "company": "Confidential — via Built In",
+    "location": "Remote (USA)",
+    "mode": "remote",
+    "seniority": "entry",
+    "pay": "Not disclosed",
+    "source": "Built In",
+    "url": "https://builtin.com/job/digital-marketing-linkedin-google/9345995",
+    "tags": [
+      "digital marketing",
+      "paid ads",
+      "linkedin",
+      "remote"
+    ],
+    "desc": "Fully remote entry-level role running paid campaigns on LinkedIn and Google; posted about 2 days ago."
+  },
+  {
+    "id": "auto-20261213-2",
+    "title": "Marketing and Content Executive",
+    "company": "SABCO Media",
+    "location": "Oman",
+    "mode": "oman",
+    "seniority": "junior",
+    "pay": "Not disclosed",
+    "source": "Naukrigulf",
+    "url": "https://truescho.com/en/jobs/marketing-content-executive-sabco-media-oman",
+    "tags": [
+      "content creation",
+      "digital marketing",
+      "oman",
+      "bilingual"
+    ],
+    "desc": "Oman role creating bilingual (Arabic/English) content across blog, social and newsletters and tracking campaign performance with analytics tools; asks for 1-3 years of experience."
+  },
+  {
+    "id": "auto-20261213-3",
+    "title": "Social Media Community Manager",
+    "company": "Agile Consultants",
+    "location": "Muscat, Oman",
+    "mode": "oman",
+    "seniority": "junior",
+    "pay": "OMR 325-600/month",
+    "source": "Agile Consultants",
+    "url": "https://www.agileconsultants.ae/jobs/social-media-community-manager-1",
+    "tags": [
+      "social media",
+      "community management",
+      "content creation",
+      "oman"
+    ],
+    "desc": "Muscat role managing social media community engagement and writing content for a client brand; asks for 1-3 years of experience in social media or digital marketing."
+  },
+  {
+    "id": "auto-20261213-4",
+    "title": "Content & Social Media Coordinator",
+    "company": "Launchmetrics",
+    "location": "Remote (UK)",
+    "mode": "remote",
+    "seniority": "junior",
+    "pay": "Not disclosed",
+    "source": "Remotive",
+    "url": "https://remotive.com/remote/jobs/marketing/content-social-media-coordinator-5011437",
+    "tags": [
+      "content creation",
+      "social media",
+      "remote",
+      "junior"
+    ],
+    "desc": "Remote (UK) role creating and coordinating content and social media activity for a fashion/retail analytics company; asks for prior experience in content or social media marketing, posted about 2 days ago."
+  },
+  {
     "id": "auto-20261212-1",
     "title": "Digital Marketing Coordinator",
     "company": "Winger Marketing",
@@ -502,78 +574,6 @@
       "education"
     ],
     "desc": "Muscat school role managing social media accounts and content; asks for 1-3 years of experience."
-  },
-  {
-    "id": "auto-20261208-4",
-    "title": "Marketing Specialist",
-    "company": "Confidential — via Qureos",
-    "location": "Muscat, Oman",
-    "mode": "oman",
-    "seniority": "junior",
-    "pay": "Not disclosed",
-    "source": "Qureos",
-    "url": "https://app.qureos.com/jobs/marketing-specialist-1758138891535",
-    "tags": [
-      "marketing",
-      "oman",
-      "training",
-      "growth"
-    ],
-    "desc": "Muscat role seeking a creative, ambitious marketing specialist, with professional training and career-growth benefits offered."
-  },
-  {
-    "id": "auto-20261208-5",
-    "title": "Digital Marketing Associate",
-    "company": "Confidential — retail chain via Qureos",
-    "location": "Oman",
-    "mode": "oman",
-    "seniority": "junior",
-    "pay": "Not disclosed",
-    "source": "Qureos",
-    "url": "https://app.qureos.com/jobs/digital-marketing-associate-1771953614687",
-    "tags": [
-      "digital marketing",
-      "social media",
-      "retail",
-      "oman"
-    ],
-    "desc": "Role managing and growing the digital and social media presence of a large retail chain across Oman."
-  },
-  {
-    "id": "auto-20261208-6",
-    "title": "Associate - Digital Marketing",
-    "company": "Majid Al Futtaim",
-    "location": "Muscat, Oman",
-    "mode": "oman",
-    "seniority": "mid",
-    "pay": "Not disclosed",
-    "source": "NaukriGulf",
-    "url": "https://www.naukrigulf.com/associate-digital-marketing-jobs-in-oman-in-majid-al-futtaim-2-to-3-years-n-cd-20010198-jid-241125502463",
-    "tags": [
-      "digital marketing",
-      "ecommerce",
-      "campaigns",
-      "oman"
-    ],
-    "desc": "Muscat retail head-office role supporting digital-marketing campaign setup and optimization; asks for 2-3 years of performance-marketing experience."
-  },
-  {
-    "id": "auto-20261207-1",
-    "title": "Brand Marketing Coordinator",
-    "company": "Nelson",
-    "location": "Remote (USA)",
-    "mode": "remote",
-    "seniority": "entry",
-    "pay": "$20-$30/hr",
-    "source": "Built In",
-    "url": "https://www.builtinboston.com/job/brand-marketing-coordinator/10987206",
-    "tags": [
-      "branding",
-      "content",
-      "remote",
-      "entry level"
-    ],
-    "desc": "Fully remote entry-level role supporting brand marketing campaigns and content execution for a staffing/recruiting company; posted yesterday."
   },
   {
     "id": "s1",
